@@ -1,0 +1,9 @@
+{
+  "appId": "com.jlsai.assistant",
+  "appName": "JLS AI",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
